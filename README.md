@@ -20,8 +20,12 @@
 
 <div align="center">
 
-## 📊 GitHub Statistics
+## 📊 MY GITHUB STATISTICS
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=JumanazarovAlibek22&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JumanazarovAlibek22&theme=tokyonight" width="100%"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JumanazarovAlibek22&theme=tokyonight" width="49%"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JumanazarovAlibek22&theme=tokyonight" width="49%"/>
 
 </div>
