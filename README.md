@@ -16,3 +16,12 @@
 <img src="https://raw.githubusercontent.com/JumanazarovAlibek22/JumanazarovAlibek22/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 
 </div>
+
+
+<div align="center">
+
+## 📊 GitHub Statistics
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=JumanazarovAlibek22&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+
+</div>
