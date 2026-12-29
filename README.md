@@ -8,3 +8,11 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;I'm+a+Web+Developer;HTML+%7C+CSS+%7C+JavaScript;Always+Learning+New+Things"/>
 
 </div>
+
+<div align="center">
+
+## 🐍 My GitHub Contribution Snake
+
+<img src="https://raw.githubusercontent.com/JumanazarovAlibek22/JumanazarovAlibek22/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+
+</div>
